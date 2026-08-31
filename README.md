@@ -171,15 +171,19 @@ A ride-hailing application focused on connecting passengers and drivers through 
 
 ---
 
-## 📊 GitHub Stats
+## 📊 GitHub Activity & Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=O-GDev&show_icons=true&theme=dark&hide_border=false&include_all_commits=true&count_private=true" height="180" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=O-GDev&theme=dark&hide_border=false" height="180" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=O-GDev&theme=tokyo-night&hide_border=true&bg_color=1a1b26" width="100%" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=O-GDev&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact" height="180" />
+  <img src="https://github-readme-stats.vercel.app/api?username=O-GDev&show_icons=true&theme=tokyonight&hide_border=false&include_all_commits=true&count_private=true&ring_color=1f6feb" height="180" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=O-GDev&theme=tokyonight&hide_border=false&ring=1f6feb" height="180" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=O-GDev&theme=tokyonight&hide_border=false&include_all_commits=true&count_private=true&layout=compact&langs_count=8&ring_color=1f6feb" height="180" />
 </p>
 
 ---
@@ -187,20 +191,20 @@ A ride-hailing application focused on connecting passengers and drivers through 
 ## 🏆 GitHub Trophies
 
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=O-GDev&theme=darkhub&no-frame=false&no-bg=false&margin-w=4" width="100%" />
+  <img src="https://github-profile-trophy.vercel.app/?username=O-GDev&theme=tokyonight&no-frame=false&no-bg=false&margin-w=4&row=2&column=4" width="100%" />
 </p>
 
 ---
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=O-GDev&label=Profile%20Views&color=0e75b6&style=flat" />
+  <img src="https://komarev.com/ghpvc/?username=O-GDev&label=Profile%20Views&color=1f6feb&style=flat-square" />
 </p>
 
 ---
 
 ## 🌐 Let's Connect
 
-<p>
+<p align="center">
   <a href="https://linkedin.com/in/Oluwagbogo-Omiwole">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
