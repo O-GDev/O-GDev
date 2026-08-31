@@ -1,146 +1,258 @@
 # 👋 Hi, I'm Oluwagbogo Omiwole
 
-### Software Engineer | Backend & Full-Stack Developer
+### 🚀 Software Engineer | Backend & Full-Stack Developer | APIs & System Design
 
-I build **scalable backend systems, APIs, web applications, and data-driven solutions** using Java, Python, JavaScript, and modern software architecture.
+I’m a passionate **Software Engineer** with **4+ years of experience** building scalable, efficient, and user-focused applications.
 
-I enjoy solving real-world problems with clean architecture, reliable APIs, databases, and distributed systems.
+I enjoy turning complex problems into clean, maintainable software — from **backend APIs and distributed systems** to **web and mobile applications**.
+
+Currently, I'm focused on strengthening my skills in **backend engineering, system design, databases, cloud infrastructure, and distributed systems**.
 
 ---
 
 ## 🚀 Featured Projects
 
-### 🔍 Fraud Detection & Investigation Platform
+### 🛡️ Fraud Detection & Investigation Platform
 
-A graph-based fraud detection system designed to identify suspicious relationships and transaction patterns across financial accounts.
+**Python · FastAPI · Neo4j · CognoDB · Cypher**
 
-**Highlights**
+A graph-based fraud detection system designed to investigate relationships between **people, accounts, devices, transactions, and financial institutions**.
 
-* 🕸️ Graph-based fraud investigation with **Neo4j / CognoDB**
-* 🔗 Models relationships between **Accounts, People, Devices & Transactions**
-* 🚨 Detects **shared devices** and suspicious money movement
-* ⚡ Backend built with **FastAPI**
-* 🧠 Uses graph relationships to investigate connected accounts
-* 🐳 Designed with scalable backend architecture in mind
+**Key Features**
 
-**Tech:** `Python` `FastAPI` `Neo4j` `CognoDB` `Cypher` `REST API`
+* 🔍 Shared-device fraud detection
+* 💸 Rapid money movement detection
+* 🕸️ Graph-based relationship investigation
+* 🏦 Connected account analysis
+* 🚨 Fraud ring / suspicious relationship detection
+* ⚡ FastAPI REST API
+* 🗄️ Neo4j / CognoDB graph database
+
+**Architecture**
+
+`FastAPI → Fraud Detection Services → Neo4j/CognoDB`
 
 ---
 
 ### 🏪 Retail POS System
 
-A retail Point-of-Sale platform designed to support sales, payments, inventory, credit management, and offline/LAN operations.
+**Java · Spring Boot · React · PostgreSQL**
 
-**Highlights**
+A retail Point-of-Sale system designed to support real-world business operations.
 
-* 🧾 Invoice & sales management
-* 💳 Multiple payment methods
+**Key Features**
+
+* 🧾 Invoice & receipt management
+* 💰 Cash & digital payments
 * 📦 Inventory management
-* 🔢 Barcode scanner & receipt printer integration
-* 💰 Credit management
+* 🏷️ Barcode scanner integration
+* 🖨️ Receipt printer support
+* 💳 Card terminal integration
+* 📊 Sales & reporting
+* 👥 Role-based access
 * 🌐 Offline/LAN operation
-* 👥 Role-based workflows for sales, cashier, collection & administration
-
-**Tech:** `Java` `Spring Boot` `React` `PostgreSQL` `Docker` `REST APIs`
 
 ---
 
-### 💳 FoodHybrid
+### 💳 Paylab — Fintech Platform
 
-A multi-role investment and food commerce platform connecting administrators, partners, vendors, drivers, and customers.
+**Django · React · PostgreSQL**
 
-**Tech:** `Django` `Django REST Framework` `React Native` `PostgreSQL` `Cloudinary` `Stripe`
-
----
-
-### ₿ Bitexly
-
-A cryptocurrency-focused application involving digital asset management, payments, and third-party financial integrations.
-
-**Tech:** `React Native` `Django` `REST APIs` `MongoDB` `Payment APIs`
+A fintech platform focused on digital financial services, payments, and wallet-based transactions.
 
 ---
 
-### 🛍️ Barndle
+### 🪙 Bitexly — Crypto Platform
 
-A marketplace platform designed around connecting buyers and sellers through a modern web experience.
+**Django · React Native · PostgreSQL**
 
-**Tech:** `React` `Node.js` `Express` `MongoDB` `REST APIs`
-
----
-
-### 🚗 Coopride
-
-A ride-hailing application focused on connecting passengers and drivers through a mobile platform.
-
-**Tech:** `React Native` `Django` `REST APIs` `PostgreSQL`
+A cryptocurrency application involving digital assets, wallets, transactions, and payment integrations.
 
 ---
 
-## 🧠 What I Work With
+### 🛍️ Barndle — Marketplace
 
-**Languages**
+**Django · React · PostgreSQL**
 
-`Java` `Python` `JavaScript` `TypeScript` `Go`
+A marketplace platform connecting buyers and sellers with product management, transactions, and user accounts.
 
-**Backend**
+---
 
-`Spring Boot` `Django` `Django REST Framework` `FastAPI` `Flask` `Node.js` `Express` `Gin`
+### 🚗 Coopride — Ride-Hailing Platform
 
-**Frontend & Mobile**
+**Django · React Native · PostgreSQL**
 
-`React` `React Native` `Next.js` `Tailwind CSS`
+A ride-hailing application connecting passengers and drivers with trip management and real-time interactions.
 
-**Databases**
+---
 
-`PostgreSQL` `MySQL` `MongoDB` `Neo4j` `SQLite`
+## 🧰 Tech Stack
 
-**Architecture & Infrastructure**
+### 👨‍💻 Languages
 
-`REST APIs` `Microservices` `gRPC` `Apache Kafka` `Docker` `Nginx` `AWS` `Linux`
+<p>
+  <img src="https://skillicons.dev/icons?i=python,java,javascript,typescript,c,cpp,go" />
+</p>
 
-**Tools**
+### ⚙️ Backend & Frameworks
 
-`Git` `GitHub` `Maven` `Gradle` `Vite` `Redux`
+<p>
+  <img src="https://skillicons.dev/icons?i=django,fastapi,spring,nodejs,express" />
+</p>
+
+### 🌐 Frontend
+
+<p>
+  <img src="https://skillicons.dev/icons?i=react,nextjs,vite,tailwind" />
+</p>
+
+### 📱 Mobile Development
+
+<p>
+  <img src="https://skillicons.dev/icons?i=react,flutter,expo" />
+</p>
+
+### 🗄️ Databases
+
+<p>
+  <img src="https://skillicons.dev/icons?i=postgres,mongodb,redis,neo4j" />
+</p>
+
+### ☁️ Cloud & DevOps
+
+<p>
+  <img src="https://skillicons.dev/icons?i=aws,docker,nginx,linux" />
+</p>
+
+### 🔧 Tools & Technologies
+
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,gitlab,maven,kafka,postman" />
+</p>
+
+### 🔌 APIs & Architecture
+
+* REST APIs
+* Microservices
+* gRPC
+* Message Queues
+* Event-Driven Architecture
+* Authentication & Authorization
+* API Gateways
+* Distributed Systems
+* System Design
+
+---
+
+## 🧠 Currently Learning
+
+```text
+Backend Engineering
+        ↓
+System Design
+        ↓
+Distributed Systems
+        ↓
+Microservices
+        ↓
+Kafka & Event-Driven Architecture
+        ↓
+Cloud & DevOps
+```
+
+I'm currently expanding my knowledge in:
+
+* ☕ Advanced Java & Spring Boot
+* 🐍 FastAPI & Python backend architecture
+* ☸️ Microservices
+* 📨 Apache Kafka
+* 🔗 gRPC
+* 🐳 Docker
+* ☁️ AWS
+* 🗄️ PostgreSQL & database optimization
+* 🕸️ Neo4j & graph databases
+* 🧩 C / C++
+* 🔷 .NET
 
 ---
 
 ## 🏗️ Engineering Interests
 
-* Backend architecture
-* RESTful API design
-* Microservices
-* Distributed systems
-* Database design
-* Graph databases
-* Event-driven architecture
-* Authentication & authorization
-* Payment integrations
-* Cloud deployment
-* Performance & scalability
+I’m particularly interested in building systems involving:
+
+```text
+                    ┌──────────────────┐
+                    │  Business Logic  │
+                    └────────┬─────────┘
+                             │
+             ┌───────────────┼───────────────┐
+             ↓               ↓               ↓
+        REST APIs       Databases       Event Systems
+             │               │               │
+             ↓               ↓               ↓
+        FastAPI          PostgreSQL        Kafka
+        Django           MongoDB           gRPC
+        Spring           Neo4j             Workers
+             │               │               │
+             └───────────────┼───────────────┘
+                             ↓
+                     Cloud Infrastructure
+                             │
+                       Docker / AWS
+```
 
 ---
 
-## 📈 GitHub Activity
+## 📊 GitHub Stats
 
-<p align="center">
-  <img src="https://github-readme-stats.shion.dev/api?username=O-GDev&theme=dark&hide_border=true&include_all_commits=false&count_private=false" height="165"/>
-  <img src="https://github-readme-stats.shion.dev/api/top-langs/?username=O-GDev&theme=dark&hide_border=true&include_all_commits=false&count_private=false&layout=compact" height="165"/>
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com/?user=O-GDev&theme=dark&hide_border=true"/>
+<p>
+  <img src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&hide_border=true" height="170"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight&hide_border=true" height="170"/>
 </p>
 
 ---
 
-## 🌐 Let's Connect
+## 🔥 GitHub Streak
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)](https://linkedin.com/in/Oluwagbogo-Omiwole)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge\&logo=gmail\&logoColor=white)](mailto:omiwoleoluwagbogo@gmail.com)
+<p>
+  <img src="https://streak-stats.demolab.com?user=YOUR_USERNAME&theme=tokyonight&hide_border=true" />
+</p>
 
 ---
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=O-GDev&style=flat-square&color=blue" alt="Profile views"/>
+## 📈 Contribution Graph
+
+<p>
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_USERNAME&theme=tokyo-night&hide_border=true" />
 </p>
+
+---
+
+## 🤝 Let's Connect
+
+<p>
+  <a href="https://github.com/YOUR_USERNAME">
+    <img src="https://skillicons.dev/icons?i=github" width="45"/>
+  </a>
+  <a href="https://www.linkedin.com/in/YOUR_LINKEDIN_USERNAME/">
+    <img src="https://skillicons.dev/icons?i=linkedin" width="45"/>
+  </a>
+</p>
+
+### 💬 Open to
+
+* 💼 Software Engineering opportunities
+* 🤝 Freelance projects
+* 🚀 Startup & product collaborations
+* 🧠 Backend & system design projects
+* 🌍 Open-source collaboration
+
+---
+
+## ⚡ Developer Philosophy
+
+> **Build software that solves real problems, scales with demand, and remains understandable to the people who maintain it.**
+
+---
+
+⭐ **If you find one of my projects useful, consider giving it a star!**
