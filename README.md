@@ -173,19 +173,10 @@ A ride-hailing application focused on connecting passengers and drivers through 
 
 ## 📊 GitHub Activity & Stats
 
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=O-GDev&theme=tokyo-night&hide_border=true&bg_color=1a1b26" width="100%" />
-</p>
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=O-GDev&show_icons=true&theme=tokyonight&hide_border=false&include_all_commits=true&count_private=true&ring_color=1f6feb" height="180" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=O-GDev&theme=tokyonight&hide_border=false&ring=1f6feb" height="180" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=O-GDev&theme=tokyonight&hide_border=false&include_all_commits=true&count_private=true&layout=compact&langs_count=8&ring_color=1f6feb" width="100%" />
-</p>
-
+![](https://github-readme-stats.shion.dev/api?username=O-GDev&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
+![](https://streak-stats.demolab.com/?user=O-GDev&theme=dark&hide_border=false)<br/>
+![](https://github-readme-stats.shion.dev/api/top-langs/?username=O-GDev&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
 ---
 
 ## 🏆 GitHub Trophies
