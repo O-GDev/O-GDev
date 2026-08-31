@@ -1,21 +1,146 @@
-# 💫 About Me:
-# About Me<br><br>Hi, I'm a passionate **Software Engineer** with **4+ years of experience** building scalable, efficient, and user-focused applications. I specialize in **Full-Stack Development**, with strong expertise in **Java** and **Python**, along with their modern frameworks and ecosystems.<br><br>I enjoy designing clean architectures, developing robust backend systems, creating responsive frontend experiences, and solving complex technical challenges. My experience spans across web applications, APIs, databases, cloud integration, and end-to-end software development.<br><br>### Tech Stack<br><br>* **Languages:** Java, Python, JavaScript, TypeScript<br>* **Backend:** Spring Boot, Django, Flask, FastAPI, Node.js<br>* **Frontend:** React, Angular, HTML, CSS, Tailwind CSS<br>* **Databases:** MySQL, PostgreSQL, MongoDB<br>* **Tools & Platforms:** Git, Docker, REST APIs, Firebase, AWS<br><br>### What I Do<br><br>* Build scalable web and mobile applications<br>* Design secure and high-performance backend systems<br>* Develop modern and responsive user interfaces<br>* Integrate third-party APIs and payment systems<br>* Optimize applications for speed, scalability, and reliability<br><br>### Beyond Code<br><br>I’m always exploring new technologies, improving my craft, and building solutions that create real impact.<br>
+# 👋 Hi, I'm Oluwagbogo Omiwole
 
+### Software Engineer | Backend & Full-Stack Developer
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/Oluwagbogo Omiwole) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:omiwoleoluwagbogo@gmail.com) 
+I build **scalable backend systems, APIs, web applications, and data-driven solutions** using Java, Python, JavaScript, and modern software architecture.
 
-# 💻 Tech Stack:
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![Bash Script](https://img.shields.io/badge/bash_script-%23121011.svg?style=for-the-badge&logo=gnu-bash&logoColor=white) ![PowerShell](https://img.shields.io/badge/PowerShell-%235391FE.svg?style=for-the-badge&logo=powershell&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Flask](https://img.shields.io/badge/flask-%23000.svg?style=for-the-badge&logo=flask&logoColor=white) ![Django](https://img.shields.io/badge/django-%23092E20.svg?style=for-the-badge&logo=django&logoColor=white) ![Bootstrap](https://img.shields.io/badge/bootstrap-%238511FA.svg?style=for-the-badge&logo=bootstrap&logoColor=white) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) ![Yarn](https://img.shields.io/badge/yarn-%232C8EBB.svg?style=for-the-badge&logo=yarn&logoColor=white) ![Vite](https://img.shields.io/badge/vite-%23646CFF.svg?style=for-the-badge&logo=vite&logoColor=white) ![React Native](https://img.shields.io/badge/react_native-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![Redux](https://img.shields.io/badge/redux-%23593d88.svg?style=for-the-badge&logo=redux&logoColor=white) ![DjangoREST](https://img.shields.io/badge/DJANGO-REST-ff1709?style=for-the-badge&logo=django&logoColor=white&color=ff1709&labelColor=gray) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![MicrosoftSQLServer](https://img.shields.io/badge/Microsoft%20SQL%20Server-CC2927?style=for-the-badge&logo=microsoft%20sql%20server&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![Framer](https://img.shields.io/badge/Framer-black?style=for-the-badge&logo=framer&logoColor=blue) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=O-GDev&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://streak-stats.demolab.com/?user=O-GDev&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=O-GDev&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
-
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=O-GDev&theme=radical&no-frame=false&no-bg=true&margin-w=4)
+I enjoy solving real-world problems with clean architecture, reliable APIs, databases, and distributed systems.
 
 ---
-[![](https://komarev.com/ghpvc/?username=O-GDev&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+## 🚀 Featured Projects
+
+### 🔍 Fraud Detection & Investigation Platform
+
+A graph-based fraud detection system designed to identify suspicious relationships and transaction patterns across financial accounts.
+
+**Highlights**
+
+* 🕸️ Graph-based fraud investigation with **Neo4j / CognoDB**
+* 🔗 Models relationships between **Accounts, People, Devices & Transactions**
+* 🚨 Detects **shared devices** and suspicious money movement
+* ⚡ Backend built with **FastAPI**
+* 🧠 Uses graph relationships to investigate connected accounts
+* 🐳 Designed with scalable backend architecture in mind
+
+**Tech:** `Python` `FastAPI` `Neo4j` `CognoDB` `Cypher` `REST API`
+
+---
+
+### 🏪 Retail POS System
+
+A retail Point-of-Sale platform designed to support sales, payments, inventory, credit management, and offline/LAN operations.
+
+**Highlights**
+
+* 🧾 Invoice & sales management
+* 💳 Multiple payment methods
+* 📦 Inventory management
+* 🔢 Barcode scanner & receipt printer integration
+* 💰 Credit management
+* 🌐 Offline/LAN operation
+* 👥 Role-based workflows for sales, cashier, collection & administration
+
+**Tech:** `Java` `Spring Boot` `React` `PostgreSQL` `Docker` `REST APIs`
+
+---
+
+### 💳 FoodHybrid
+
+A multi-role investment and food commerce platform connecting administrators, partners, vendors, drivers, and customers.
+
+**Tech:** `Django` `Django REST Framework` `React Native` `PostgreSQL` `Cloudinary` `Stripe`
+
+---
+
+### ₿ Bitexly
+
+A cryptocurrency-focused application involving digital asset management, payments, and third-party financial integrations.
+
+**Tech:** `React Native` `Django` `REST APIs` `MongoDB` `Payment APIs`
+
+---
+
+### 🛍️ Barndle
+
+A marketplace platform designed around connecting buyers and sellers through a modern web experience.
+
+**Tech:** `React` `Node.js` `Express` `MongoDB` `REST APIs`
+
+---
+
+### 🚗 Coopride
+
+A ride-hailing application focused on connecting passengers and drivers through a mobile platform.
+
+**Tech:** `React Native` `Django` `REST APIs` `PostgreSQL`
+
+---
+
+## 🧠 What I Work With
+
+**Languages**
+
+`Java` `Python` `JavaScript` `TypeScript` `Go`
+
+**Backend**
+
+`Spring Boot` `Django` `Django REST Framework` `FastAPI` `Flask` `Node.js` `Express` `Gin`
+
+**Frontend & Mobile**
+
+`React` `React Native` `Next.js` `Tailwind CSS`
+
+**Databases**
+
+`PostgreSQL` `MySQL` `MongoDB` `Neo4j` `SQLite`
+
+**Architecture & Infrastructure**
+
+`REST APIs` `Microservices` `gRPC` `Apache Kafka` `Docker` `Nginx` `AWS` `Linux`
+
+**Tools**
+
+`Git` `GitHub` `Maven` `Gradle` `Vite` `Redux`
+
+---
+
+## 🏗️ Engineering Interests
+
+* Backend architecture
+* RESTful API design
+* Microservices
+* Distributed systems
+* Database design
+* Graph databases
+* Event-driven architecture
+* Authentication & authorization
+* Payment integrations
+* Cloud deployment
+* Performance & scalability
+
+---
+
+## 📈 GitHub Activity
+
+<p align="center">
+  <img src="https://github-readme-stats.shion.dev/api?username=O-GDev&theme=dark&hide_border=true&include_all_commits=false&count_private=false" height="165"/>
+  <img src="https://github-readme-stats.shion.dev/api/top-langs/?username=O-GDev&theme=dark&hide_border=true&include_all_commits=false&count_private=false&layout=compact" height="165"/>
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=O-GDev&theme=dark&hide_border=true"/>
+</p>
+
+---
+
+## 🌐 Let's Connect
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)](https://linkedin.com/in/Oluwagbogo-Omiwole)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge\&logo=gmail\&logoColor=white)](mailto:omiwoleoluwagbogo@gmail.com)
+
+---
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=O-GDev&style=flat-square&color=blue" alt="Profile views"/>
+</p>
