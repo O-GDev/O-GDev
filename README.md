@@ -149,10 +149,9 @@ A ride-hailing application focused on connecting passengers and drivers through 
 
 ## 📈 GitHub Activity
 
-<p>
-  <img src="https://github-readme-stats.vercel.app/api?username=O-GDev&show_icons=true&theme=tokyonight&hide_border=true" height="170"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=O-GDev&layout=compact&theme=tokyonight&hide_border=true" height="170"/>
-</p>
+<p align="center"> <img src="https://github-readme-stats.vercel.app/api?username=O-GDev&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" height="180" /> <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=O-GDev&layout=compact&theme=tokyonight&hide_border=true" height="180" /> </p>
+
+<p align="center"> <img src="https://streak-stats.demolab.com?user=YOUR_USERNAME&theme=tokyonight&hide_border=true" height="180" /> </p>
 
 ---
 
