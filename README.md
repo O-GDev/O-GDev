@@ -1,209 +1,153 @@
 # 👋 Hi, I'm Oluwagbogo Omiwole
 
-### 🚀 Software Engineer | Backend & Full-Stack Developer | APIs & System Design
+### Software Engineer | Backend & Full-Stack Developer
 
-I’m a passionate **Software Engineer** with **4+ years of experience** building scalable, efficient, and user-focused applications.
+I build **scalable backend systems, APIs, web applications, and data-driven solutions** using Java, Python, JavaScript, and modern software architecture.
 
-I enjoy turning complex problems into clean, maintainable software — from **backend APIs and distributed systems** to **web and mobile applications**.
-
-Currently, I'm focused on strengthening my skills in **backend engineering, system design, databases, cloud infrastructure, and distributed systems**.
+I enjoy solving real-world problems with clean architecture, reliable APIs, databases, and distributed systems.
 
 ---
 
 ## 🚀 Featured Projects
 
-### 🛡️ Fraud Detection & Investigation Platform
+### 🔍 Fraud Detection & Investigation Platform
 
-**Python · FastAPI · Neo4j · CognoDB · Cypher**
+A graph-based fraud detection system designed to identify suspicious relationships and transaction patterns across financial accounts.
 
-A graph-based fraud detection system designed to investigate relationships between **people, accounts, devices, transactions, and financial institutions**.
+**Highlights**
 
-**Key Features**
+* 🕸️ Graph-based fraud investigation with **Neo4j / CognoDB**
+* 🔗 Models relationships between **Accounts, People, Devices & Transactions**
+* 🚨 Detects **shared devices** and suspicious money movement
+* ⚡ Backend built with **FastAPI**
+* 🧠 Uses graph relationships to investigate connected accounts
+* 🐳 Designed with scalable backend architecture in mind
 
-* 🔍 Shared-device fraud detection
-* 💸 Rapid money movement detection
-* 🕸️ Graph-based relationship investigation
-* 🏦 Connected account analysis
-* 🚨 Fraud ring / suspicious relationship detection
-* ⚡ FastAPI REST API
-* 🗄️ Neo4j / CognoDB graph database
+**Tech:** <img src="https://skillicons.dev/icons?i=python,fastapi,neo4j" height="40" />
 
-**Architecture**
-
-`FastAPI → Fraud Detection Services → Neo4j/CognoDB`
+`CognoDB` `Cypher` `REST API`
 
 ---
 
 ### 🏪 Retail POS System
 
-**Java · Spring Boot · React · PostgreSQL**
+A retail Point-of-Sale platform designed to support sales, payments, inventory, credit management, and offline/LAN operations.
 
-A retail Point-of-Sale system designed to support real-world business operations.
+**Highlights**
 
-**Key Features**
-
-* 🧾 Invoice & receipt management
-* 💰 Cash & digital payments
+* 🧾 Invoice & sales management
+* 💳 Multiple payment methods
 * 📦 Inventory management
-* 🏷️ Barcode scanner integration
-* 🖨️ Receipt printer support
-* 💳 Card terminal integration
-* 📊 Sales & reporting
-* 👥 Role-based access
+* 🔢 Barcode scanner & receipt printer integration
+* 💰 Credit management
 * 🌐 Offline/LAN operation
+* 👥 Role-based workflows for sales, cashier, collection & administration
+
+**Tech:** <img src="https://skillicons.dev/icons?i=java,spring,react,postgres,docker" height="40" />
+
+`REST APIs`
 
 ---
 
-### 💳 Paylab — Fintech Platform
+### 💳 FoodHybrid
 
-**Django · React · PostgreSQL**
+A multi-role investment and food commerce platform connecting administrators, partners, vendors, drivers, and customers.
 
-A fintech platform focused on digital financial services, payments, and wallet-based transactions.
+**Tech:** <img src="https://skillicons.dev/icons?i=django,react,postgres,cloudinary" height="40" />
 
----
-
-### 🪙 Bitexly — Crypto Platform
-
-**Django · React Native · PostgreSQL**
-
-A cryptocurrency application involving digital assets, wallets, transactions, and payment integrations.
+`Django REST Framework` `React Native` `Stripe`
 
 ---
 
-### 🛍️ Barndle — Marketplace
+### ₿ Bitexly
 
-**Django · React · PostgreSQL**
+A cryptocurrency-focused application involving digital asset management, payments, and third-party financial integrations.
 
-A marketplace platform connecting buyers and sellers with product management, transactions, and user accounts.
+**Tech:** <img src="https://skillicons.dev/icons?i=react,django,mongodb" height="40" />
 
----
-
-### 🚗 Coopride — Ride-Hailing Platform
-
-**Django · React Native · PostgreSQL**
-
-A ride-hailing application connecting passengers and drivers with trip management and real-time interactions.
+`React Native` `REST APIs` `Payment APIs`
 
 ---
 
-## 🧰 Tech Stack
+### 🛍️ Barndle
 
-### 👨‍💻 Languages
+A marketplace platform designed around connecting buyers and sellers through a modern web experience.
+
+**Tech:** <img src="https://skillicons.dev/icons?i=react,nodejs,express,mongodb" height="40" />
+
+`REST APIs`
+
+---
+
+### 🚗 Coopride
+
+A ride-hailing application focused on connecting passengers and drivers through a mobile platform.
+
+**Tech:** <img src="https://skillicons.dev/icons?i=react,django,postgres" height="40" />
+
+`React Native` `REST APIs`
+
+---
+
+## 🧠 What I Work With
+
+### 💻 Languages
 
 <p>
-  <img src="https://skillicons.dev/icons?i=python,java,javascript,typescript,c,cpp,go" />
+<img src="https://skillicons.dev/icons?i=java,python,javascript,typescript,go" height="45" />
 </p>
 
-### ⚙️ Backend & Frameworks
+### ⚙️ Backend
 
 <p>
-  <img src="https://skillicons.dev/icons?i=django,fastapi,spring,nodejs,express" />
+<img src="https://skillicons.dev/icons?i=spring,django,fastapi,flask,nodejs,express,go" height="45" />
 </p>
 
-### 🌐 Frontend
+### 🎨 Frontend & Mobile
 
 <p>
-  <img src="https://skillicons.dev/icons?i=react,nextjs,vite,tailwind" />
-</p>
-
-### 📱 Mobile Development
-
-<p>
-  <img src="https://skillicons.dev/icons?i=react,flutter,expo" />
+<img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,expo,flutter" height="45" />
 </p>
 
 ### 🗄️ Databases
 
 <p>
-  <img src="https://skillicons.dev/icons?i=postgres,mongodb,redis,neo4j" />
+<img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,neo4j,sqlite" height="45" />
 </p>
 
-### ☁️ Cloud & DevOps
+### 🏗️ Architecture & Infrastructure
 
 <p>
-  <img src="https://skillicons.dev/icons?i=aws,docker,nginx,linux" />
+<img src="https://skillicons.dev/icons?i=docker,nginx,aws,linux,kafka" height="45" />
 </p>
 
-### 🔧 Tools & Technologies
+`REST APIs` `Microservices` `gRPC` `Event-Driven Architecture`
+
+### 🛠️ Tools
 
 <p>
-  <img src="https://skillicons.dev/icons?i=git,github,gitlab,maven,kafka,postman" />
+<img src="https://skillicons.dev/icons?i=git,github,maven,gradle,vite,redux" height="45" />
 </p>
-
-### 🔌 APIs & Architecture
-
-* REST APIs
-* Microservices
-* gRPC
-* Message Queues
-* Event-Driven Architecture
-* Authentication & Authorization
-* API Gateways
-* Distributed Systems
-* System Design
-
----
-
-## 🧠 Currently Learning
-
-```text
-Backend Engineering
-        ↓
-System Design
-        ↓
-Distributed Systems
-        ↓
-Microservices
-        ↓
-Kafka & Event-Driven Architecture
-        ↓
-Cloud & DevOps
-```
-
-I'm currently expanding my knowledge in:
-
-* ☕ Advanced Java & Spring Boot
-* 🐍 FastAPI & Python backend architecture
-* ☸️ Microservices
-* 📨 Apache Kafka
-* 🔗 gRPC
-* 🐳 Docker
-* ☁️ AWS
-* 🗄️ PostgreSQL & database optimization
-* 🕸️ Neo4j & graph databases
-* 🧩 C / C++
-* 🔷 .NET
 
 ---
 
 ## 🏗️ Engineering Interests
 
-I’m particularly interested in building systems involving:
-
-```text
-                    ┌──────────────────┐
-                    │  Business Logic  │
-                    └────────┬─────────┘
-                             │
-             ┌───────────────┼───────────────┐
-             ↓               ↓               ↓
-        REST APIs       Databases       Event Systems
-             │               │               │
-             ↓               ↓               ↓
-        FastAPI          PostgreSQL        Kafka
-        Django           MongoDB           gRPC
-        Spring           Neo4j             Workers
-             │               │               │
-             └───────────────┼───────────────┘
-                             ↓
-                     Cloud Infrastructure
-                             │
-                       Docker / AWS
-```
+* Backend architecture
+* RESTful API design
+* Microservices
+* Distributed systems
+* Database design
+* Graph databases
+* Event-driven architecture
+* Authentication & authorization
+* Payment integrations
+* Cloud deployment
+* Performance & scalability
 
 ---
 
-## 📊 GitHub Stats
+## 📈 GitHub Activity
 
 <p>
   <img src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&hide_border=true" height="170"/>
@@ -212,47 +156,13 @@ I’m particularly interested in building systems involving:
 
 ---
 
-## 🔥 GitHub Streak
+## 🌐 Let's Connect
 
 <p>
-  <img src="https://streak-stats.demolab.com?user=YOUR_USERNAME&theme=tokyonight&hide_border=true" />
-</p>
-
----
-
-## 📈 Contribution Graph
-
-<p>
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_USERNAME&theme=tokyo-night&hide_border=true" />
-</p>
-
----
-
-## 🤝 Let's Connect
-
-<p>
-  <a href="https://github.com/YOUR_USERNAME">
-    <img src="https://skillicons.dev/icons?i=github" width="45"/>
+  <a href="https://linkedin.com/in/Oluwagbogo-Omiwole">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
-  <a href="https://www.linkedin.com/in/YOUR_LINKEDIN_USERNAME/">
-    <img src="https://skillicons.dev/icons?i=linkedin" width="45"/>
+  <a href="mailto:omiwoleoluwagbogo@gmail.com">
+    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
   </a>
 </p>
-
-### 💬 Open to
-
-* 💼 Software Engineering opportunities
-* 🤝 Freelance projects
-* 🚀 Startup & product collaborations
-* 🧠 Backend & system design projects
-* 🌍 Open-source collaboration
-
----
-
-## ⚡ Developer Philosophy
-
-> **Build software that solves real problems, scales with demand, and remains understandable to the people who maintain it.**
-
----
-
-⭐ **If you find one of my projects useful, consider giving it a star!**
