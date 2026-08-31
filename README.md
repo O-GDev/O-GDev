@@ -183,22 +183,18 @@ A ride-hailing application focused on connecting passengers and drivers through 
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=O-GDev&theme=tokyonight&hide_border=false&include_all_commits=true&count_private=true&layout=compact&langs_count=8&ring_color=1f6feb" height="180" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=O-GDev&theme=tokyonight&hide_border=false&include_all_commits=true&count_private=true&layout=compact&langs_count=8&ring_color=1f6feb" width="100%" />
 </p>
 
 ---
 
 ## 🏆 GitHub Trophies
 
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=O-GDev&theme=tokyonight&no-frame=false&no-bg=false&margin-w=4&row=2&column=4" width="100%" />
-</p>
+![](https://github-profile-trophy.vercel.app/?username=O-GDev&theme=radical&no-frame=false&no-bg=true&margin-w=4)
 
 ---
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=O-GDev&label=Profile%20Views&color=1f6feb&style=flat-square" />
-</p>
+[![](https://komarev.com/ghpvc/?username=O-GDev&icon=0&color=0)](https://visitcount.itsvg.in)
 
 ---
 
