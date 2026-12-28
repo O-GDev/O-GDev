@@ -20,7 +20,7 @@ I built the Django back end (private) and most of the Flutter app (public).
 ## Freelance work (private code)
 
 - **Foodhybrid**, investment and vendor platform: wallet funding, withdrawals, earnings tracking and staged vendor payouts. React, Django, PostgreSQL.
-- **89Driver**, restaurant delivery app: built the mobile front end. React Native.
+- **89Restaurant and 89Driver**, linked delivery apps where restaurants request a rider and drivers handle the pickup: built the screens for 89Restaurant and most of those for 89Driver. React Native.
 - **Coopride**, rides and parcels: built the front end, with live tracking and fare estimates using Google Maps. React Native.
 - **Paylab**, payments app: back end and mobile app, connecting CoralPay, Providus and Flutterwave for virtual accounts, transfers and bill payments, with verification codes, transaction PINs and signed requests to CoralPay. Django, React Native.
 - **Barndle**, student marketplace: planned, built and deployed for a client. React Native, Spring Boot, MySQL, Cloudinary.
