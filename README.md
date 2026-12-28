@@ -14,13 +14,16 @@ Login with refresh tokens, cart, orders, wallet and Paystack payments. Money is 
 **[Sentry](https://github.com/O-GDev/fraud-intel-platform)**: fraud investigation platform in FastAPI, a graph database and React/TypeScript
 Finds shared devices, rapid money movement and circular transfers with graph queries, and draws the links between accounts.
 
+**[Retail POS](https://github.com/Segun-Retail/desktop-app)**: point-of-sale app for shops, in Flutter with a Django back end
+The Flutter app is public. The Django back end is private.
+
 ## Freelance work (private code)
 
 - **Foodhybrid**, investment and vendor platform: wallet funding, withdrawals, earnings tracking and staged vendor payouts. React, Django, PostgreSQL.
 - **89Driver**, restaurant delivery app: front end and back end, with automatic rerouting when a driver declines or misses an order. React Native, Django.
 - **Coopride**, rides and parcels: live tracking and fare estimates with Google Maps. React Native, Django.
 - **Paylab**, payments app: two-factor authentication, transaction PINs and encrypted API requests. Django.
-- **Barndle**, student marketplace: planned, built and deployed for a client. React Native, Spring Boot, MySQL, Firebase.
+- **Barndle**, student marketplace: planned, built and deployed for a client. React Native, Spring Boot, MySQL, Cloudinary.
 
 ## Tools
 
