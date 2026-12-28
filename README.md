@@ -1,201 +1,30 @@
-# 👋 Hi, I'm Oluwagbogo Omiwole
+# Oluwagbogo Omiwole
 
-### Software Engineer | Backend & Full-Stack Developer
+**Software engineer focused on backend: Python/Django, Java/Spring Boot, and React when a project needs a front end.**
 
-I build **scalable backend systems, APIs, web applications, and data-driven solutions** using Java, Python, JavaScript, and modern software architecture.
+I have built web and mobile products on a freelance basis since 2021, mostly around payments, wallets, deliveries and marketplaces. Based in Lagos and open to remote work.
 
-I enjoy solving real-world problems with clean architecture, reliable APIs, databases, and distributed systems.
+[LinkedIn](https://www.linkedin.com/in/oluwagbogo-omiwole) · [Email](mailto:omiwoleoluwagbogo@gmail.com)
 
----
+## Projects you can read
 
-## 🚀 Featured Projects
+**[marketHub](https://github.com/O-GDev/marketHub)**: marketplace and wallet API in Java and Spring Boot
+Login with refresh tokens, cart, orders, wallet and Paystack payments. Money is stored as whole kobo, and balance changes lock the wallet row so two payments can't spend the same money. Has automated tests and a Docker setup.
 
-### 🔍 Fraud Detection & Investigation Platform
+**[Sentry](https://github.com/O-GDev/fraud-intel-platform)**: fraud investigation platform in FastAPI, a graph database and React/TypeScript
+Finds shared devices, rapid money movement and circular transfers with graph queries, and draws the links between accounts.
 
-A graph-based fraud detection system designed to identify suspicious relationships and transaction patterns across financial accounts.
+**[Retail POS](https://github.com/Segun-Retail/desktop-app)**: point-of-sale app for shops, in progress
+I built the Django back end (private) and most of the Flutter app (public).
 
-**Highlights**
+## Freelance work (private code)
 
-- 🕸️ Graph-based fraud investigation with **Neo4j / CognoDB**
-- 🔗 Models relationships between **Accounts, People, Devices & Transactions**
-- 🚨 Detects **shared devices** and suspicious money movement
-- ⚡ Backend built with **FastAPI**
-- 🧠 Uses graph relationships to investigate connected accounts
-- 🐳 Designed with scalable backend architecture in mind
+- **Foodhybrid**, investment and vendor platform: wallet funding, withdrawals, earnings tracking and staged vendor payouts. React, Django, PostgreSQL.
+- **89Restaurant and 89Driver**, linked delivery apps where restaurants request a rider and drivers handle the pickup: built the screens for 89Restaurant and most of those for 89Driver. React Native.
+- **Coopride**, rides and parcels: built the front end, with live tracking and fare estimates using Google Maps. React Native.
+- **Paylab**, payments app: back end and mobile app, connecting CoralPay, Providus and Flutterwave for virtual accounts, transfers and bill payments, with verification codes, transaction PINs and signed requests to CoralPay. Django, React Native.
+- **Barndle**, student marketplace: planned, built and deployed for a client. React Native, Spring Boot, MySQL, Cloudinary.
 
-**Tech**
+## Tools
 
-<p>
-  <img src="https://skillicons.dev/icons?i=python,fastapi,neo4j" height="40" />
-</p>
-
-`CognoDB` `Cypher` `REST API`
-
----
-
-### 🏪 Retail POS System
-
-A retail Point-of-Sale platform designed to support sales, payments, inventory, credit management, and offline/LAN operations.
-
-**Highlights**
-
-- 🧾 Invoice & sales management
-- 💳 Multiple payment methods
-- 📦 Inventory management
-- 🔢 Barcode scanner & receipt printer integration
-- 💰 Credit management
-- 🌐 Offline/LAN operation
-- 👥 Role-based workflows for sales, cashier, collection & administration
-
-**Tech**
-
-<p>
-  <img src="https://skillicons.dev/icons?i=java,spring,react,postgres,docker" height="40" />
-</p>
-
-`REST APIs`
-
----
-
-### 💳 FoodHybrid
-
-A multi-role investment and food commerce platform connecting administrators, partners, vendors, drivers, and customers.
-
-**Tech**
-
-<p>
-  <img src="https://skillicons.dev/icons?i=django,react,postgres,cloudinary" height="40" />
-</p>
-
-`Django REST Framework` `React Native` `Stripe`
-
----
-
-### ₿ Bitexly
-
-A cryptocurrency-focused application involving digital asset management, payments, and third-party financial integrations.
-
-**Tech**
-
-<p>
-  <img src="https://skillicons.dev/icons?i=react,django,mongodb" height="40" />
-</p>
-
-`React Native` `REST APIs` `Payment APIs`
-
----
-
-### 🛍️ Barndle
-
-A marketplace platform designed around connecting buyers and sellers through a modern web experience.
-
-**Tech**
-
-<p>
-  <img src="https://skillicons.dev/icons?i=react,nodejs,express,mongodb" height="40" />
-</p>
-
-`REST APIs`
-
----
-
-### 🚗 Coopride
-
-A ride-hailing application focused on connecting passengers and drivers through a mobile platform.
-
-**Tech**
-
-<p>
-  <img src="https://skillicons.dev/icons?i=react,django,postgres" height="40" />
-</p>
-
-`React Native` `REST APIs`
-
----
-
-## 🧠 What I Work With
-
-### 💻 Languages
-
-<p>
-  <img src="https://skillicons.dev/icons?i=java,python,javascript,typescript,go" height="45" />
-</p>
-
-### ⚙️ Backend
-
-<p>
-  <img src="https://skillicons.dev/icons?i=spring,django,fastapi,flask,nodejs,express,gin" height="45" />
-</p>
-
-### 🎨 Frontend & Mobile
-
-<p>
-  <img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,expo,flutter" height="45" />
-</p>
-
-### 🗄️ Databases & Caching
-
-<p>
-  <img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,neo4j,sqlite,redis" height="45" />
-</p>
-
-### ☁️ Architecture & Infrastructure
-
-<p>
-  <img src="https://skillicons.dev/icons?i=aws,docker,nginx,linux,kafka" height="45" />
-</p>
-
-`REST APIs` `Microservices` `gRPC` `Event-Driven Architecture`
-
-### 🛠️ Tools
-
-<p>
-  <img src="https://skillicons.dev/icons?i=git,github,maven,gradle,vite,redux,postman" height="45" />
-</p>
-
----
-
-## 🏗️ Engineering Interests
-
-- Backend architecture
-- RESTful API design
-- Microservices
-- Distributed systems
-- Database design
-- Graph databases
-- Event-driven architecture
-- Authentication & authorization
-- Payment integrations
-- Cloud deployment
-- Performance & scalability
-
----
-
-## 📊 GitHub Activity & Stats
-
-
-![](https://github-readme-stats.shion.dev/api?username=O-GDev&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://streak-stats.demolab.com/?user=O-GDev&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=O-GDev&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
----
-
-## 🏆 GitHub Trophies
-
-![](https://github-profile-trophy.vercel.app/?username=O-GDev&theme=radical&no-frame=false&no-bg=true&margin-w=4)
-
----
-
-[![](https://komarev.com/ghpvc/?username=O-GDev&icon=0&color=0)](https://visitcount.itsvg.in)
-
----
-
-## 🌐 Let's Connect
-
-<p align="center">
-  <a href="https://linkedin.com/in/Oluwagbogo-Omiwole">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-  <a href="mailto:omiwoleoluwagbogo@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
-</p>
+Python, Java, JavaScript, TypeScript, SQL · Django, FastAPI, Flask, Spring Boot, Express · React, Next.js, React Native · PostgreSQL, MySQL · Docker, Git, Pytest, Selenium
