@@ -22,7 +22,7 @@ The Flutter app is public. The Django back end is private.
 - **Foodhybrid**, investment and vendor platform: wallet funding, withdrawals, earnings tracking and staged vendor payouts. React, Django, PostgreSQL.
 - **89Driver**, restaurant delivery app: front end and back end, with automatic rerouting when a driver declines or misses an order. React Native, Django.
 - **Coopride**, rides and parcels: live tracking and fare estimates with Google Maps. React Native, Django.
-- **Paylab**, payments app: two-factor authentication, transaction PINs and encrypted API requests. Django.
+- **Paylab**, payments app: back end and mobile app, connecting CoralPay, Providus and Flutterwave for virtual accounts, transfers and bill payments, with verification codes, transaction PINs and signed requests to CoralPay. Django, React Native.
 - **Barndle**, student marketplace: planned, built and deployed for a client. React Native, Spring Boot, MySQL, Cloudinary.
 
 ## Tools
